@@ -1,0 +1,5 @@
+storage/
+export/
+qv.tgz
+deploy.log
+__pycache__/
